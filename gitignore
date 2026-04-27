@@ -1,0 +1,27 @@
+# Данные хакатона (нельзя выкладывать)
+train.csv
+test_features.csv
+sample_submission.csv
+
+# Промежуточные файлы моделей
+*.pkl
+*.joblib
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
